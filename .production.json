@@ -1,14 +1,14 @@
 {
-  "articles": 25,
-  "content_commit": "f8138be302c0fadf9fd8e6328c12fcc742a229df",
+  "articles": 26,
+  "content_commit": "67c78b3e20a44408fb31d8a63d7ce6d5ced7f95a",
   "engine_commit": "1fac795d0f63766c18a25090ed84d0d292f1c1dc",
-  "files_count": 583,
-  "manifest_sha256": "03f7ef25a253a53af33394f3ef54c23cf04ff40a483f0213d6a3ecdd73b11d22",
+  "files_count": 586,
+  "manifest_sha256": "03d1ead479404a89debdde166d593b46f165bf24ebc913266626411234a9dd1c",
   "origin": "https://blog.365hbgj.com",
   "pages": 1,
-  "release": "20261231T083809144Z-1fac795",
-  "reused_files": 585,
+  "release": "20261231T091053243Z-1fac795",
+  "reused_files": 509,
   "status": "deployed_and_origin_verified",
-  "transferred_bytes": 34858,
+  "transferred_bytes": 1093500,
   "version": 1
 }
